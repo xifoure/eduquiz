@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+    font-family: 'Hurme';
+    src: url('../fonts/hurme/HurmeGeometricSans1-SemiBold.otf') format('opentype');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Hurme';
+    src: url('../fonts/hurme/HurmeGeometricSans1-Bold.otf') format('opentype');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Hurme';
+    src: url('../fonts/hurme/HurmeGeometricSans1-Light.otf') format('opentype');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+* {
+    font-family: 'Hurme', system-ui, -apple-system, sans-serif;
+}
+
+p {
+    font-weight: 300;
+}
+
+[x-cloak] {
+    display: none;
+}
